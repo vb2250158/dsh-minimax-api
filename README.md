@@ -52,7 +52,7 @@ Not provided: realtime voice conversation (audio-in / audio-out), voice cloning,
 
 | Component | Requirement | Verified |
 | --- | --- | --- |
-| dsh | `>=0.3.0-rc.1 <0.4.0-0` via `engines.dsh` | Compatibility declaration starts at `0.3.0-rc.1`; this release has not yet been integration-tested in a clean profile. Chat and media calls need a real key — see [VALIDATION.md](VALIDATION.md) |
+| dsh | `>=0.3.0-rc.1 <0.4.0-0 \|\| 0.4.0-alpha.1` via `engines.dsh` | Compatibility declaration starts at `0.3.0-rc.1`; this release has not yet been integration-tested in a clean profile. Chat and media calls need a real key — see [VALIDATION.md](VALIDATION.md) |
 | Node.js | `>=22.19.0` | CI runs Node 22.19 and 24 on Linux and Windows |
 | MiniMax | Official open platform, international (`api.minimax.io`) or China (`api.minimaxi.com` / `api.minimax.cn`) | Chat verified live with a real key on the China M Plan route; the media endpoints are documented only — see [VALIDATION.md](VALIDATION.md) |
 | React | `^19.3.1` peer dependency, shared with the DSH client | Required by the DSH 0.3 client runtime |

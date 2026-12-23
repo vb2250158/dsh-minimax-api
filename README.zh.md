@@ -52,7 +52,7 @@
 
 | 组件 | 要求 | 已验证情况 |
 | --- | --- | --- |
-| dsh | `engines.dsh` 要求 `>=0.3.0-rc.1 <0.4.0-0` | 兼容声明从 `0.3.0-rc.1` 起；该版本尚未在干净 profile 做集成验证。对话与媒体调用需要真实 Key —— 见 [VALIDATION.md](VALIDATION.md) |
+| dsh | `engines.dsh` 要求 `>=0.3.0-rc.1 <0.4.0-0 \|\| 0.4.0-alpha.1` | 兼容声明从 `0.3.0-rc.1` 起；该版本尚未在干净 profile 做集成验证。对话与媒体调用需要真实 Key —— 见 [VALIDATION.md](VALIDATION.md) |
 | Node.js | `>=22.19.0` | CI 在 Linux 与 Windows 上跑 Node 22.19 与 24 |
 | React | peer 依赖 `^19.3.1`，与 DSH 客户端共享 | DSH 0.3 客户端运行时要求 |
 | MiniMax | 官方开放平台，国际 `api.minimax.io` 或国内 `api.minimaxi.com` / `api.minimax.cn` | 对话已用真实 Key 在国内 M Plan 路线实测跑通；媒体端点仅依据官方文档 —— 见 [VALIDATION.md](VALIDATION.md) |
