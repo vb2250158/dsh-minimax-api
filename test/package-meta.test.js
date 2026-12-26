@@ -67,17 +67,17 @@ test('the bundle patch points at real package specifiers', async () => {
 test('the manifest follows the unified dsh baseline', async () => {
   const manifest = JSON.parse(await readFile(resolve(root, 'package.json'), 'utf8'));
   assert.equal(manifest.dsh.manifestVersion, 1);
-  assert.equal(manifest.engines.dsh, '>=0.3.0-rc.1 <0.4.0-0 || 0.4.0-alpha.1');
+  assert.equal(manifest.engines.dsh, '>=0.3.0-rc.1 <0.4.0-0 || 0.4.0-alpha.1 || 0.4.0-alpha.2');
   assert.equal(manifest.engines.node, '>=22.19.0');
   assert.equal(manifest.peerDependencies.react, '^19.3.1');
   assert.equal(manifest.peerDependencies['react-dom'], '^19.3.1');
   assert.equal(manifest.devDependencies.react, '^19.3.1');
   const baseline = {
-    '@deepseek-ai/cordis': '>=4.0.4 <5.0.0 || 4.2.2-alpha.1 || 4.2.2-alpha.3',
-    '@deepseek-ai/schemastery': '>=3.18.4 <4.0.0 || 3.20.2-alpha.1 || 3.20.2-alpha.3',
-    '@deepseek-ai/dsh-credentials': '>=0.3.0-rc.1 <0.4.0-0 || 0.4.0-alpha.1',
-    '@deepseek-ai/dsh-llm-pi-ai': '>=0.3.0-rc.1 <0.4.0-0 || 0.4.0-alpha.1',
-    '@deepseek-ai/dsh-tools': '>=0.3.0-rc.1 <0.4.0-0 || 0.4.0-alpha.1',
+    '@deepseek-ai/cordis': '>=4.0.4 <5.0.0 || 4.2.2-alpha.1 || 4.2.2-alpha.3 || 4.2.2-alpha.4',
+    '@deepseek-ai/schemastery': '>=3.18.4 <4.0.0 || 3.20.2-alpha.1 || 3.20.2-alpha.3 || 3.20.2-alpha.4',
+    '@deepseek-ai/dsh-credentials': '>=0.3.0-rc.1 <0.4.0-0 || 0.4.0-alpha.1 || 0.4.0-alpha.2',
+    '@deepseek-ai/dsh-llm-pi-ai': '>=0.3.0-rc.1 <0.4.0-0 || 0.4.0-alpha.1 || 0.4.0-alpha.2',
+    '@deepseek-ai/dsh-tools': '>=0.3.0-rc.1 <0.4.0-0 || 0.4.0-alpha.1 || 0.4.0-alpha.2',
   };
   for (const [name, range] of Object.entries(baseline)) {
     assert.equal(manifest.peerDependencies[name], range, name);
