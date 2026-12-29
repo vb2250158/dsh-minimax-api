@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.0-fork.5 (2026-12-29)
+
+- 安装清单增加 DSH 0.4.1-alpha.1、Cordis 4.3.1-alpha.1、Schemastery 3.21.1-alpha.1，保留既有版本范围。
+- The manifest adds DSH 0.4.1-alpha.1, Cordis 4.3.1-alpha.1 and Schemastery 3.21.1-alpha.1 alongside prior versions.
+
 ## 0.4.0-fork.4 (2026-12-26)
 
 - 兼容目标：DSH 0.4.0-rc.1。保留已有版本范围，验证待完成。
